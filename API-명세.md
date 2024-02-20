@@ -141,6 +141,7 @@
 <br/><br/><br/><br/>
 
 # Chatting APIs
+#### WS - /api/chat
 <br/><br/><br/><br/>
 
 # Recommend API
