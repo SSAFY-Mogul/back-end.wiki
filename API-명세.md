@@ -251,8 +251,25 @@
 + parameters
   + keyword: 검색 키워드
 
-# Search APIs
-<br/><br/><br/><br/>
-
 # User APIs
-<br/><br/><br/><br/>
+
+#### POST- /api/user/login
++ 로그인
++ Request Body
+```json
+{
+    "username":"string",
+    "password":"string",
+}
+```
+
+#### POST- /api/user/signup
++ 회원가입
++ Request Body
+```json
+{
+    "username":"string",
+    "password":"string",
+    "nickname":"string",
+}
+```
