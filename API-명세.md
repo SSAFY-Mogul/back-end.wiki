@@ -147,7 +147,109 @@
 <br/><br/><br/><br/>
 
 # Article APIs
-<br/><br/><br/><br/>
+#### GET - /api/board
++ 게시글 전체 조회
++ parameters
+    + pno : 가져올 데이터의 페이지 번호
+    + count : 가져올 데이터의 갯수
+
+#### GET - /api/board/{id}
++ 게시글 단일 조회
++ parameters
+    + id : 게시글 아이디(식별자)
+
+#### POST - /api/board
++ 게시글 생성
++ Request Body
+
+```json
+{
+  "title": "string",
+  "content": "string",
+  "articleTagList": [
+    {
+      "tag": "string"
+    }
+  ]
+}
+```
+#### PATCH - /api/board
++ 게시글 수정
++ Request Body
+```json
+{
+  "title": "string",
+  "content": "string",
+  "id": 0
+}
+```
+#### DELETE - /api/board/{id}
++ 게시글 삭제
++ parameters
+  + id: 게시글 id(식별자)
+
+#### GET- /api/board/search
++ 게시글 삭제
++ parameters
+  + keyword: 검색 키워드
+
+#### GET- /api/board/my
++ 내가 작성한 게시글 리스트 조회
++ parameters
+    + pno : 가져올 데이터의 페이지 번호
+    + count : 가져올 데이터의 갯수
+
+#### GET- /api/board/count
++ 게시글 전체 개수 조회
+
+# Comment APIs
+
+#### GET- /api/board/{articleId}/comment
++ 해당 게시글에 달린 모든 댓글을 조회
++ parameters
+    + articleId : 게시글 아이디(식별자)
+
+#### POST- /api/board/{articleId}/comment
++ 해당 게시글에 댓글을 작성
++ parameters
+    + articleId : 게시글 아이디(식별자)
++ Request Body
+```
+{
+  "content": "string",
+  "group": 0, 
+  "article": {
+    "id": articleId
+  }
+}
+```
+댓글은 id를 가지며, 대댓글은 group 값으로 댓글의 id를 가집니다.
+부모댓글의 group 값은 0입니다.
+ 
+
+#### GET- /api/board/comment/my
++ 내가 작성한 댓글들을 조회
++ parameters
+    + pno : 가져올 데이터의 페이지 번호
+    + count : 가져올 데이터의 갯수
+
+#### GET- /api/board/{articleId}/comment/{commentId}
++ 댓글을 삭제 
++ parameters
+    + commentId: 댓글 아이디(식별자)
+
+
+# Search APIs
+
+#### GET- /api/search/webtoon
++ 웹툰 검색 
++ parameters
+  + keyword: 검색 키워드
+
+#### GET- /api/search/webtoon/title
++ 웹툰 검색 
++ parameters
+  + keyword: 검색 키워드
 
 # Search APIs
 <br/><br/><br/><br/>
