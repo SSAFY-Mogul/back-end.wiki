@@ -1,4 +1,4 @@
-`Mogul`의 Wiki에 오신것을 환영합니다.
+😀 안녕하세요,`Mogul`의 Wiki에 오신것을 환영합니다.
 각 위키에는 다음과 같은 내용을 담고있습니다.
 
 ## [프로젝트 개요](https://github.com/SSAFY-Mogul/back-end/wiki/%EA%B0%9C%EC%9A%94)
