@@ -1,5 +1,4 @@
-# API 명세
-### Webtoon APIs
+# Webtoon APIs
 + GET - /api/webtoon
     + 웹툰 탭의 메인페이지
     + 웹툰 인기순
@@ -49,6 +48,6 @@
     + path variables
          + webtoon-id : 좋아요를 취소할 웹툰의 아이디(식별자) 값
 
-### Review APIs
-### Library APIs
-### Chatting APIs
+# Review APIs
+# Library APIs
+# Chatting APIs
