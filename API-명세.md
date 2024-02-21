@@ -141,10 +141,23 @@
 <br/><br/><br/><br/>
 
 # Chatting APIs
-#### WS - /api/chat
+#### WS - /api/chat/{webtoon-id}
++ 채팅
++ path variables
+    + webtoon-id : 채팅방이 위치한 웹툰의 아이디
+#### GET - /api/history/{webtoon-id}
++ 채팅 기록 조회
++ path variables
+    + webtoon-id : 채팅 방이 위치한 웹툰의 아이디
++ parameters
+    + start : 가져올 기록 데이터의 시작 일시
+    + end : 가져올 기록 데이터의 종료 일시
 <br/><br/><br/><br/>
 
 # Recommend API
+#### GET - /api/recommend
++ 추천 조회
++ 사용자의 리뷰에 기반하여 웹툰을 추천한다.
 <br/><br/><br/><br/>
 
 # Article APIs
