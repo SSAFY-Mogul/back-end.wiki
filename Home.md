@@ -12,7 +12,10 @@ git 컨벤션부터 시작하여 네이밍 컨벤션까지 코드 컨벤션을 �
 프로젝트의 가독성과 균일한 품질의 코드를 위하여, 백엔드 프로젝트 내부에서 Rule을 정하였습니다. 
 
 ## [사용기술](https://github.com/SSAFY-Mogul/back-end/wiki/%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0)
-사용한 기술과 해당 기술을 사용한 이유에 대해 작성하였습니다.
+사용한 기술에 대해 작성하였습니다.
+
+## [사용기술상세](https://github.com/SSAFY-Mogul/back-end/wiki/%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8)
+해당 기술들을 사용한 이유에 대하여 작성하였습니다.
 
 ## [기능명세](https://github.com/SSAFY-Mogul/back-end/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
 구현하고자한 기능에 대한 명세를 담았습니다.
